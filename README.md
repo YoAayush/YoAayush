@@ -83,7 +83,7 @@ I'm a **Full Stack Engineer** who loves turning ideas into polished, production-
 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
 ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white)
 
 ---
@@ -94,9 +94,7 @@ I'm a **Full Stack Engineer** who loves turning ideas into polished, production-
 
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YoAayush&theme=tokyonight)
 
-| Stats | Top Languages |
-| :---: | :---: |
-| ![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YoAayush&theme=tokyonight) | ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YoAayush&theme=tokyonight) |
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YoAayush&theme=tokyonight)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=YoAayush&theme=tokyonight&hide_border=true)
 
